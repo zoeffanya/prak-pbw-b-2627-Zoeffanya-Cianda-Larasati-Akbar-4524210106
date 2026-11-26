@@ -5,57 +5,25 @@
 </head>
 <body>
     <h2>Tambah Mahasiswa</h2>
-
-    <?php if (isset($validation)): ?>
-        <div style="color: red;">
-            <?= $validation->listErrors(); ?>
-        </div>
-    <?php endif; ?>
-
     <form action="/mahasiswa/simpan" method="post">
         NIM:
-        <input
-            type="text"
-            name="nim"
-            value="<?= esc($input['nim'] ?? ''); ?>"
-            required
-        >
+        <input type="text" name="nim" required>
         <br><br>
-
         Nama:
-        <input
-            type="text"
-            name="nama"
-            value="<?= esc($input['nama'] ?? ''); ?>"
-            required
-        >
+        <input type="text" name="nama" required>
         <br><br>
-
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
         Prodi:
-        <input
-            type="text"
-            name="prodi"
-            value="<?= esc($input['prodi'] ?? ''); ?>"
-            required
-        >
+        <input type="text" name="prodi" required>
+        Angkatan:
+        <input type="text" name="angkatan" required>
         <br><br>
-
         IPK:
-        <input
-            type="number"
-            step="0.01"
-            min="0"
-            max="4"
-            name="ipk"
-            value="<?= esc($input['ipk'] ?? ''); ?>"
-            required
-        >
+        <input type="number" step="0.01" name="ipk" required>
         <br><br>
-
         <button type="submit">Simpan</button>
     </form>
-
-    <br>
-    <a href="/mahasiswa">Kembali</a>
 </body>
 </html>

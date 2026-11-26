@@ -3,6 +3,7 @@
 namespace App\Controllers;
 
 use App\Controllers\BaseController;
+use CodeIgniter\HTTP\ResponseInterface;
 
 class DashboardController extends BaseController
 {
@@ -14,7 +15,6 @@ class DashboardController extends BaseController
             'jumlahMK' => 40,
             'jumlahKRS' => 350
         ];
-
-        return view('dashboard', $data);
+        return view( 'dashboard', $data);
     }
 }
